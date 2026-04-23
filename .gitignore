@@ -1,0 +1,28 @@
+# Xcode
+# 此项目使用 XcodeGen (project.yml) 生成工程文件，因此忽略生成的工程文件和工作区
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+DerivedData/
+.swiftpm/
+
+# Build artifacts
+build/
+*.app
+*.appex
+*.dSYM
+*.dmg
+*.swiftmodule
+*.swiftdoc
+*.abi.json
+*.swiftsourceinfo
+
+# OS X
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+
+# Logs
+*.log
+pkd_logs.txt

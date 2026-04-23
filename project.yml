@@ -1,0 +1,36 @@
+name: RightClick
+options:
+  bundleIdPrefix: com.rightclick
+targets:
+  RightClick:
+    type: application
+    platform: macOS
+    deploymentTarget: "13.0"
+    sources: 
+      - path: RightClick
+      - path: Shared
+    info/plist: RightClick/Info.plist
+    settings:
+      CODE_SIGN_IDENTITY: "-"
+      CODE_SIGN_ENTITLEMENTS: RightClick/RightClick.entitlements
+      ENABLE_HARDENED_RUNTIME: YES
+      GENERATE_INFOPLIST_FILE: NO
+      CFBundleDevelopmentRegion: "zh_CN"
+      CFBundleLocalizations: ["zh_CN"]
+      ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    dependencies:
+      - target: RightClickExtension
+
+  RightClickExtension:
+    type: app-extension
+    platform: macOS
+    deploymentTarget: "13.0"
+    sources: 
+      - path: RightClickExtension
+      - path: Shared
+    info/plist: RightClickExtension/Info.plist
+    settings:
+      CODE_SIGN_IDENTITY: "-"
+      CODE_SIGN_ENTITLEMENTS: RightClickExtension/RightClickExtension.entitlements
+      PRODUCT_BUNDLE_IDENTIFIER: com.rightclick.RightClick.Extension
+      GENERATE_INFOPLIST_FILE: NO
